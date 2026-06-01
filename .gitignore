@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+
+.env
+.env*.local
+
+.npm-cache
+.tmp
+.codex-tools
+.pw-browsers
+.data
+storage
+
+*.log
